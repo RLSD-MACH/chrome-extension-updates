@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
+  <app appid="ilaiegoajipjemmnbpfhloahkalcnaje">
+    <updatecheck codebase="https://rlsd-mach.github.io/chrome-extension-updates/stable/chrome-extension-1.64.8.crx" version="1.64.8"/>
+  </app>
+</gupdate>
